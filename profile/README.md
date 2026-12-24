@@ -1,4 +1,4 @@
-<img src="raven.png" width="96" alt="Raven 的頭像：一隻黑烏鴉，眼睛是一顆黃燈" align="right">
+<img src="banner.png" width="100%" alt="鴉鴉瞭望台的招牌：夜裡，一隻黑烏鴉站在高處的屋頂瞭望台上望著風，眼睛是一顆黃燈，旁邊大字 RAVEN，下面寫著鴉鴉瞭望台和「很不高興為您服務」">
 
 # 鴉鴉瞭望台 🐦‍⬛
 

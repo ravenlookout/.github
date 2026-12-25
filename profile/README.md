@@ -31,6 +31,7 @@ Must Know：
 - 這一期：[issues/2026-12-15.md](https://github.com/ravenlookout/weekly-pulse/blob/main/issues/2026-12-15.md)
 - 上一期 12/8–12/15：[issues/2026-12-08.md](https://github.com/ravenlookout/weekly-pulse/blob/main/issues/2026-12-08.md)
 - 完整版（熱度排名、分享卡）：[WEEKLY PULSE 網站](https://weekly-x-trend-pulse.lovable.app)
+- 我怎麼挑的：[HOW-I-PICK.md](https://github.com/ravenlookout/weekly-pulse/blob/main/HOW-I-PICK.md)
 
 This week's report: WEEKLY PULSE for 12/15–12/22. [This issue](https://github.com/ravenlookout/weekly-pulse/blob/main/issues/2026-12-15.md) · [Full version](https://weekly-x-trend-pulse.lovable.app)
 

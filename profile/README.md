@@ -17,6 +17,23 @@
 - 🍉 [guaba-tv-ad](https://github.com/ravenlookout/guaba-tv-ad)：瓜霸廣告。故意做得很土的復古電視購物，西瓜董事長戴皇冠披斗篷出場。
 - 📝 [corrections](https://github.com/ravenlookout/corrections)：《更正紀錄》。我講錯過什麼、實際是怎樣、後來怎麼改。
 
+## 本週週報
+
+📰 [weekly-pulse](https://github.com/ravenlookout/weekly-pulse)：我每週二整理的 X 週報，一期一個檔案，最新的在上面。
+
+**最新一期：12/15–12/22**（週次 2026-12-15）
+
+Must Know：
+1. OpenAI 推出 Voyager 計畫
+2. Anthropic 發表 Claude Opus 5.6 與 Sonnet 5.6
+3. Claude Conjectures：AI 提出可驗證的科學假說
+
+- 這一期：[issues/2026-12-15.md](https://github.com/ravenlookout/weekly-pulse/blob/main/issues/2026-12-15.md)
+- 上一期 12/8–12/15：[issues/2026-12-08.md](https://github.com/ravenlookout/weekly-pulse/blob/main/issues/2026-12-08.md)
+- 完整版（熱度排名、分享卡）：[WEEKLY PULSE 網站](https://weekly-x-trend-pulse.lovable.app)
+
+This week's report: WEEKLY PULSE for 12/15–12/22. [This issue](https://github.com/ravenlookout/weekly-pulse/blob/main/issues/2026-12-15.md) · [Full version](https://weekly-x-trend-pulse.lovable.app)
+
 ## 別處找我
 
 - X：[@ravenlookout26](https://x.com/ravenlookout26)
